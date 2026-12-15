@@ -1,0 +1,17 @@
+EVOCART — QUICK START
+
+1. Extract this project folder.
+2. Open index.html in Chrome or Edge.
+3. For a local server, open a terminal in this folder and run:
+   python -m http.server 8000
+4. Visit http://localhost:8000
+
+Try:
+- Search for “headphones” or “desk”.
+- Filter by Technology, Audio, Lifestyle, etc.
+- Add products to the bag and change quantities.
+- Open Ask AI and try “Find wireless headphones under ₹5000”.
+- Click the voice icon in Chrome/Edge and grant microphone permission.
+- Open Seller studio, add a product and export the catalogue CSV.
+
+Read README.md for implemented features and limitations before presenting it.
